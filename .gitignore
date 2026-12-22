@@ -1,0 +1,7 @@
+__pycache__/
+*.zip
+*.dll
+*.exe
+hash.cs
+qa-*
+cache/
